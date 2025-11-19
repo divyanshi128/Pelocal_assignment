@@ -1,0 +1,56 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Django
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+
+# Raw SQL task DB (optional; keep if you don’t want to commit user data)
+todo.db
+
+# If you want to commit todo.db, comment the line above
+
+# Django collected static files
+staticfiles/
+static_root/
+
+# Media uploads
+media/
+
+# VSCode / IDE files
+.vscode/
+.idea/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# pytest cache
+.pytest_cache/
+
+# pip cache
+pip-wheel-metadata/
+
+# OS / Misc files
+.DS_Store
+Thumbs.db
+
+# Environment variables or secrets
+.env
+.env.local
+.env.*.local
